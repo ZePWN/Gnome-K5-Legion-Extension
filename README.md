@@ -6,7 +6,7 @@ Adds a **Legion Keyboard RGB** tile to GNOME's system menu with:
 - static color presets;
 - `Breath`, `Smooth`, and `Wave` effects.
 
-The extension requires the `legion-kb-rgb` binary and Linux USB permissions described in the main [README](../README.md#usage). The app's GUI can remain open while the extension controls the keyboard.
+The extension requires the [legion-kb-rgb](https://github.com/4JX/L5P-Keyboard-RGB) binary and Linux USB permissions described in the main [README](../README.md#usage). The app's GUI can remain open while the extension controls the keyboard.
 
 The extension uses the keyboard's `High` mode above 50% and `Low` mode at 50%
 and below. Preset colors are scaled toward black: at 50%, their highest RGB
