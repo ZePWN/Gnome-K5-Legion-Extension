@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="legion-kb-rgb">
+  <schema id="org.gnome.shell.extensions.legion-kb-rgb" path="/org/gnome/shell/extensions/legion-kb-rgb/">
+    <key name="selected-preset" type="s">
+      <default>'white'</default>
+    </key>
+    <key name="brightness" type="i">
+      <default>100</default>
+      <range min="0" max="100"/>
+    </key>
+    <key name="presets" type="s">
+      <default>'[{"id":"red","label":"Red","effect":"Static","colors":[255,0,0,255,0,0,255,0,0,255,0,0],"enabled":true},{"id":"green","label":"Green","effect":"Static","colors":[0,255,0,0,255,0,0,255,0,0,255,0],"enabled":true},{"id":"blue","label":"Blue","effect":"Static","colors":[0,0,255,0,0,255,0,0,255,0,0,255],"enabled":true},{"id":"white","label":"White","effect":"Static","colors":[255,255,255,255,255,255,255,255,255,255,255,255],"enabled":true},{"id":"breath","label":"Breath","effect":"Breath","colors":[255,0,0,0,255,0,0,0,255,255,255,0],"enabled":true},{"id":"smooth","label":"Smooth","effect":"Smooth","enabled":true},{"id":"wave","label":"Wave","effect":"Wave","enabled":true}]'</default>
+    </key>
+  </schema>
+</schemalist>

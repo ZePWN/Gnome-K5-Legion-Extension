@@ -1,0 +1,17 @@
+{
+  "uuid": "legion-kb-rgb@4jx.github.io",
+  "name": "Legion Keyboard RGB",
+  "description": "Control Legion keyboard brightness, colors, and effects from the system menu.\n\nRequires the separately installed legion-kb-rgb application and its USB permissions.",
+  "prefs-gtk": "prefs.js",
+  "url": "https://github.com/4JX/L5P-Keyboard-RGB",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.legion-kb-rgb"
+}
